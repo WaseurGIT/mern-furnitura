@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "100% Quality",
+    "image": "./resources/icon-1.webp"
+  },
+  {
+    "id": 2,
+    "title": "Free Delivery",
+    "image": "./resources/icon-2.webp"
+  },
+  {
+    "id": 3,
+    "title": "Easy Return",
+    "image": "./resources/icon-3.png"
+  },
+  {
+    "id": 4,
+    "title": "Secured Payments",
+    "image": "./resources/icon-4.webp"
+  }
+]

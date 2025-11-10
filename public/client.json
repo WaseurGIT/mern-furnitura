@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "img": "/resources/client_1.avif",
+    "name": "Jhon Michle",
+    "designation": "CEO",
+    "speech": "Ut faucibus pulvinar elementum integer enim neque volutpat. Amet consectetur adipiscing elit pellentes queattis aliquam."
+  },
+  {
+    "id": 2,
+    "img": "/resources/client_2.avif",
+    "name": "Albesna",
+    "designation": "Designer",
+    "speech": "Suscipit tellus mauris a diam maecenas sed. Pellentesque sit amet porttitor aget. A diam maecenas sed enim. Aliquent lectus proin."
+  },
+  {
+    "id": 3,
+    "img": "/resources/client_3.avif",
+    "name": "Michael",
+    "designation": "Developer",
+    "speech": "Etiam tempor orci eu lobortis elementum nibh tellus. Quis auctor elit sed vulputate mi sit. Ipsum faucibus vitar aliquet."
+  }
+]

@@ -1,0 +1,27 @@
+.best-card {
+  background: #fae6ca;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.5s ease;
+}
+
+.best-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, #fae6ca, white);
+  transition: left 0.5s ease;
+  z-index: 0;
+}
+
+.best-card:hover::before {
+  left: 0;
+}
+
+.best-card > * {
+  position: relative; /* make text appear above the pseudo-element */
+  z-index: 1;
+}
