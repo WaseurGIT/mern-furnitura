@@ -1,10 +1,24 @@
+import { useEffect } from "react";
+import AOS from "aos";
+import "aos/dist/aos.css";
 import "./Summary.css";
 
 const Summary = () => {
+  useEffect(() => {
+    AOS.init({
+      duration: 2000, // animation duration (ms)
+      easing: "ease-in-out",
+      once: true, // animate only once when scrolled into view
+    });
+  }, []);
+
   return (
     <div className="flex items-center justify-center mb-10">
-      {/* 1 */}
-      <div className="card bg-base-100 w-80 h-[650px] shadow-sm">
+      {/* Left Card */}
+      <div
+        className="card bg-base-100 w-80 h-[650px] shadow-sm"
+        data-aos="fade-right"
+      >
         <figure className="relative">
           <img src="/resources/home-image-1.webp" alt="Shoes" />
         </figure>
@@ -16,8 +30,12 @@ const Summary = () => {
           <button className="bg-black text-white px-6 h-10">View All</button>
         </div>
       </div>
-      {/* 2 */}
-      <div className="card bg-base-100 w-[400px] shadow-sm mx-5">
+
+      {/* Middle Card */}
+      <div
+        className="card bg-base-100 w-[400px] shadow-sm mx-5"
+        data-aos="fade-up"
+      >
         <figure className="relative">
           <img src="/resources/home-image-2.webp" alt="Shoes" />
         </figure>
@@ -29,8 +47,12 @@ const Summary = () => {
           <button className="bg-black text-white px-6 h-10">View All</button>
         </div>
       </div>
-      {/* 3 */}
-      <div className="card bg-base-100 w-80 h-[650px] shadow-sm">
+
+      {/* Right Card */}
+      <div
+        className="card bg-base-100 w-80 h-[650px] shadow-sm"
+        data-aos="fade-left"
+      >
         <figure className="relative top-70">
           <img
             src="/resources/home-image-3.webp"

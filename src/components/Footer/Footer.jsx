@@ -30,7 +30,10 @@ const Footer = () => {
         </nav>
         <nav>
           <h6 className="footer-title">Payment Details</h6>
-          <a className="link link-hover">Quisque id diam vel quam <br /> elementum pulvinar etiam non <br /> quam gese</a>
+          <a className="link link-hover">
+            Quisque id diam vel quam <br /> elementum pulvinar etiam non <br />{" "}
+            quam gese
+          </a>
           {/* add icons here */}
         </nav>
         <nav>

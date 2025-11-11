@@ -4,6 +4,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/autoplay";
 import { Autoplay } from "swiper/modules";
+import { motion } from "framer-motion";
 
 const GetInTouch = () => {
   const [clients, setClients] = useState([]);
@@ -15,7 +16,12 @@ const GetInTouch = () => {
   }, []);
 
   return (
-    <div>
+    <motion.div
+      initial={{ opacity: 0, y: 100 }} // Start from below with no visibility
+      whileInView={{ opacity: 1, y: 0 }} // Fade in & move to normal position
+      transition={{ duration: 1, ease: "easeOut" }}
+      viewport={{ once: true, amount: 0.3 }} // Trigger once when 30% visible
+    >
       <SectionTitle
         subHeading={"Get In Touch"}
         heading={"DELIGHTFUL CLIENTS"}
@@ -57,7 +63,7 @@ const GetInTouch = () => {
           ))}
         </Swiper>
       </div>
-    </div>
+    </motion.div>
   );
 };
 
