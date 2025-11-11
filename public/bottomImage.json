@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "bottomImage": "/resources/bottom_image_1.webp"
+  },
+  {
+    "id": 2,
+    "bottomImage": "/resources/bottom_image_2.webp"
+  },
+  {
+    "id": 3,
+    "bottomImage": "/resources/bottom_image_3.webp"
+  },
+  {
+    "id": 4,
+    "bottomImage": "/resources/bottom_image_4.webp"
+  },
+  {
+    "id": 5,
+    "bottomImage": "/resources/bottom_image_5.webp"
+  },
+  {
+    "id": 6,
+    "bottomImage": "/resources/bottom_image_6.webp"
+  }
+]

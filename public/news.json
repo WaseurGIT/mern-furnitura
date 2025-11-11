@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "newsTitle": "User-friendly and comfortable home furniture",
+    "newsImage": "/resources/news_1.webp",
+    "date": "June 21, 2022",
+    "description": "Pulvinar mattis ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec..."
+  },
+  {
+    "id": 2,
+    "newsTitle": "Things you have to think about before buying sofa",
+    "newsImage": "/resources/news_2.webp",
+    "date": "June 21, 2022",
+    "description": "Ornare quam ut eros et nisl sagittis vestibulun Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec moll..."
+  }
+]

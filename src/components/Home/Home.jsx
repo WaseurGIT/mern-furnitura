@@ -5,6 +5,9 @@ import Summary from '../Summary/Summary';
 import BestSell from '../BestSell/BestSell';
 import LatestCollection from '../LatestCollection/LatestCollection';
 import GetInTouch from '../GetInTouch/GetInTouch';
+import News from '../News/News';
+import BottomImage from '../BottomImage/BottomImage';
+import Subscription from '../Subscription/Subscription';
 
 const Home = () => {
     return (
@@ -15,6 +18,9 @@ const Home = () => {
             <BestSell></BestSell>
             <LatestCollection></LatestCollection>
             <GetInTouch></GetInTouch>
+            <News></News>
+            <BottomImage></BottomImage>
+            <Subscription></Subscription>
         </div>
     );
 };
